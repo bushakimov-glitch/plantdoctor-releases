@@ -9,13 +9,23 @@
 
 ## Установка (Android)
 
-1. Скачайте файл **PlantDoctor-2.0.0-release.apk** (кнопка *Download* на
+1. Скачайте файл **PlantDoctor-2.0.2-arm64.apk** (кнопка *Download* на
    [странице релиза](https://github.com/bushakimov-glitch/plantdoctor-releases/releases)).
 2. Откройте скачанный файл. Android попросит разрешить «установку неизвестных
    приложений» для вашего браузера/файлового менеджера — разрешите.
 3. Дождитесь установки и запустите приложение.
 4. При первом запуске разрешите доступ к камере и уведомлениям
    (напоминания об уходе). Всё остальное работает офлайн.
+
+## Что в 2.0.2
+
+- **SensorCare — умные уведомления по датчику влажности:** датчик
+  (ESP32, MQTT) сообщает фактическую влажность почвы, приложение знает
+  норму каждого вида (у каждого цветка своя) и говорит, чего цветку
+  нужно прямо сейчас — после AI-распознавания и по мере изменения
+  данных. Без свежих данных — без додумывания.
+- **Техническая поддержка в приложении:** FAQ, диагностика устройства,
+  отправка сообщения разработчику (Настройки → Поддержка).
 
 ## Что в 2.0.0 — Умный дом
 
@@ -56,6 +66,7 @@
 
 | Файл | Назначение | SHA-256 |
 |---|---|---|
+| PlantDoctor-2.0.2-arm64.apk | установка на устройство (Android 7.0+, arm64 — все телефоны 2018+) | 56F67CF7786CA2D8414A96D751CD114D54C12F92A9911A315E07EA1C13FF08A9 |
 | PlantDoctor-2.0.0-release.apk | установка на устройство | 7C8F3E481B2997907A4F74B734C6C49CA67FDEA16FFA5E35AA8784441530A052 |
 | PlantDoctor-2.0.0-release.aab | только для Google Play (не для установки) | 3E9BBC4571C7499E9C4E62BB2ABCCDB2A2B72F20014C131160CBBB7B18F8E71C |
 
@@ -75,7 +86,7 @@
 
 ## Орнату (Android)
 
-1. **PlantDoctor-2.0.0-release.apk** файлын жүктеп алыңыз.
+1. **PlantDoctor-2.0.2-arm64.apk** файлын жүктеп алыңыз.
 2. Файлды ашыңыз. Android «белгісіз қосымшаларды орнатуға» рұқсат сұрайды —
    рұқсат етіңіз.
 3. Орнату аяқталғаннан кейін қосымшаны іске қосыңыз.
@@ -98,7 +109,7 @@ Photos never leave your phone — no servers, accounts or subscriptions.
 
 ## Install (Android)
 
-1. Download **PlantDoctor-2.0.0-release.apk** (*Download* button on the
+1. Download **PlantDoctor-2.0.2-arm64.apk** (*Download* button on the
    [release page](https://github.com/bushakimov-glitch/plantdoctor-releases/releases)).
 2. Open the downloaded file. Android will ask to allow "install unknown
    apps" for your browser/file manager — allow it.
